@@ -63,6 +63,7 @@ Learning by playing. Good when drills get boring.
 | Morse Battleship | Battleship played in CW | https://tools.hamradioduo.com/morse-battleship/ |
 | Morse ATC | Guide aircraft by copying CW | http://morseatc.s3-website.eu-central-1.amazonaws.com/ |
 | Morse Walker | Walk a map by copying callsigns | https://morsewalker.com/ |
+| Morse Relay | Daily two-letter CW puzzle about character spacing, with audio and visual clues | https://www.blackravenai.com/apps/circuit-quest/morse/relay/ |
 
 ## Training software
 
